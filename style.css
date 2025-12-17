@@ -112,9 +112,7 @@ hr{
     font-weight: bold;
     color: #8b4a2b;
 }
-/* ===================== */
-/* التابلت (أقل من لاب) */
-/* ===================== */
+
 @media (max-width: 1024px) {
     .food {
         margin-left: 0;
@@ -126,7 +124,7 @@ hr{
     .top img {
         width: 80%;
     }
-
+}
 @media (max-width: 768px) {
 
     body {
